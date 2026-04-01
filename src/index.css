@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgb(255 242 181 / 15%), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgb(85 183 132 / 20%), transparent 42%),
+    linear-gradient(140deg, #12372a, #0a241b 60%, #153d2f);
+}
