@@ -38,7 +38,7 @@ function CardFace({ card }: { card: PlayingCard }) {
       className="card sprite-card"
       aria-label={`${card.rank} of ${card.suit}`}
       style={{
-        backgroundImage: 'url(/cards.png)',
+        backgroundImage: 'url(/black-jack/cards.png)',
         backgroundPosition: `-${offset.x}px -${offset.y}px`,
         backgroundSize: `${CARD_SPRITE_WIDTH * 13}px ${CARD_SPRITE_HEIGHT * 4}px`,
       }}
